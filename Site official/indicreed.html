@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INDICREED STUDIOS - Cinematic Video & Motion Graphics Agency</title>
+    
+    <meta name="description" content="INDICREED STUDIOS is a cinematic video editing and motion graphics agency specializing in high-impact short-form and YouTube content. Elevate your brand's story. Based in Meerut, India.">
+    <meta name="keywords" content="video editing agency, cinematic video production, motion graphics, short form video editor, YouTube editing services, content creation, INDICREED STUDIOS, Meerut, Aryan Sharma">
+
+    <meta property="og:title" content="INDICREED STUDIOS | Cinematic Video Editing & Motion Graphics Agency">
+    <meta property="og:description" content="We transform ordinary footage into extraordinary, high-impact videos for creators and businesses. Specialized in short-form content and YouTube editing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="YOUR_LIVE_URL_HERE">
+    <meta property="og:image" content="https://placehold.co/1200x630/0a0a0a/3b82f6?text=INDICREED+STUDIOS+VIDEO">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@IndicreedStudio"> 
+    <meta name="twitter:creator" content="@IndicreedStudio"> 
+    <meta name="twitter:title" content="INDICREED STUDIOS | Cinematic Video & Motion Graphics">
+    <meta name="twitter:description" content="We transform ordinary footage into extraordinary, high-impact videos for creators and businesses. Specialized in short-form content and YouTube editing.">
+    <meta name="twitter:image" content="https://placehold.co/1200x630/0a0a0a/3b82f6?text=INDICREED+STUDIOS+VIDEO">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "INDICREED STUDIOS",
+        "url": "YOUR_LIVE_URL_HERE",
+        "logo": "YOUR_LOGO_URL_HERE",
+        "sameAs": [
+            "https://www.instagram.com/aryan_indicreed/",
+            "https://www.linkedin.com/company/indicreed-studios",
+            "https://www.youtube.com/@Indicreed"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-7037311229",
+            "contactType": "Sales"
+        },
+        "description": "Video editing and motion graphics agency specializing in cinematic, high-impact short-form and long-form video content."
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --color-bg: #050505;
+            --color-accent: #3b82f6; /* Blue-500 */
+            --color-light: #e5e7eb;
+        }   
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-light);
+            line-height: 1.6;
+        }
+        /* Custom Cinematic Effects */
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 10%, rgba(59, 130, 246, 0.1), transparent 75%);
+            min-height: 90vh;
+        }
+        .section-glow {
+            position: relative;
+            overflow: hidden;
+            /* Subtle dark grid pattern for background texture */
+            background-image: linear-gradient(to right, #111 1px, transparent 1px), linear-gradient(to bottom, #111 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .glass-card {
+            border: 1px solid rgba(59, 130, 246, 0.3); /* Subtle blue border */
+            background: rgba(10, 10, 10, 0.7); /* Darker, slightly transparent background */
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: var(--color-accent);
+            transform: translateY(-4px);
+            box-shadow: 0 15px 25px rgba(59, 130, 246, 0.15);
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+        }
+        .cta-button:hover {
+            background-color: #2563eb;
+            transform: scale(1.03);
+        }
+        /* Style adjustments for better contrast in content sections */
+        .list-style-check li {
+            position: relative;
+            padding-left: 1.75rem;
+            margin-bottom: 0.75rem;
+        }
+        .list-style-check li::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 5px;
+            width: 1rem;
+            height: 1rem;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%233b82f6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 11.08V12a10 10 0 1 1-5.93-9.14'%3E%3C/path%3E%3Cpolyline points='22 4 12 14.01 9 11.01'%3E%3C/polyline%3E%3C/svg%3E");
+            background-size: contain;
+        }
+        /* Custom font style for the 'A' */
+        .cinzel-font {
+            font-family: 'Cinzel', serif;
+        }
+        
+        /* Brand Logo Animation */
+        .brand-item {
+            transition: all 0.3s ease;
+            /* Subtle border and background for the card */
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 1rem;
+        }
+        .brand-item img {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            /* CRITICAL: This turns black logos WHITE and sets starting opacity */
+            filter: brightness(0) invert(1) opacity(0.6);
+        }
+        .brand-item:hover {
+            border-color: rgba(59, 130, 246, 0.4); /* Blue border on hover */
+            background: rgba(59, 130, 246, 0.05); /* Slight blue tint */
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.3);
+        }
+        .brand-item:hover img {
+            /* Bright white with a glow on hover */
+            filter: brightness(0) invert(1) opacity(1) drop-shadow(0 0 5px rgba(255,255,255,0.5));
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body onload="lucide.createIcons()">
+
+    <header class="sticky top-0 left-0 right-0 z-50 bg-black/70 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-black text-white tracking-widest uppercase">INDICREED STUDIOS<span class="text-blue-500">.</span></a>
+            <nav class="hidden md:flex space-x-8 items-center text-sm font-semibold">
+                <a href="#about" class="text-gray-300 hover:text-blue-400 transition-colors">About</a>
+                <a href="#services" class="text-gray-300 hover:text-blue-400 transition-colors">Services</a>
+                <!-- Replaced Portfolio with Brands -->
+                <a href="#brands" class="text-gray-300 hover:text-blue-400 transition-colors font-bold">BRANDS</a>
+                <a href="#why-us" class="text-gray-300 hover:text-blue-400 transition-colors">Our Edge</a>
+                <a href="#contact" class="px-5 py-2 text-white bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors cta-button">
+                    Start a Project
+                </a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-white">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 border-t border-gray-800 absolute w-full bg-black/90">
+             <a href="#about" class="block py-3 text-gray-300 hover:text-blue-400 transition-colors border-b border-gray-800">About</a>
+             <a href="#services" class="block py-3 text-gray-300 hover:text-blue-400 transition-colors border-b border-gray-800">Services</a>
+             <!-- Replaced Portfolio with Brands in Mobile Menu -->
+             <a href="#brands" class="block py-3 text-blue-400 font-bold hover:text-blue-300 transition-colors border-b border-gray-800">BRANDS</a>
+             <a href="#why-us" class="block py-3 text-gray-300 hover:text-blue-400 transition-colors border-b border-gray-800">Our Edge</a>
+             <a href="#contact" class="block mt-4 text-center py-3 text-white bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors cta-button">Start a Project</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="flex items-center justify-center text-center px-6 pt-32 pb-20 relative overflow-hidden hero-gradient">
+            <div class="z-10 max-w-6xl mx-auto">
+                <p class="text-sm font-semibold uppercase tracking-[0.3em] text-blue-400 mb-4">INDICREED STUDIOS — THE ART OF THE CUT</p>
+                <h1 class="text-5xl md:text-8xl font-extrabold text-white leading-tight">
+                    Where <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-blue-600">Ordinary</span>
+                    <br class="hidden sm:block">
+                    Becomes <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">Extraordinary</span>.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 mt-8 max-w-4xl mx-auto">
+                    We are a dynamic video editing and motion graphics agency specializing in transforming raw footage into cinematic, high-impact stories that captivate audiences and elevate your brand presence.
+                </p>
+                <div class="mt-12 flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="https://indicreed.my.canva.site/" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-blue-600 text-white font-bold rounded-xl shadow-lg cta-button">
+                             <i data-lucide="monitor-play" class="w-5 h-5 inline-block mr-2"></i> View Our Portfolio
+                    </a>
+                    <a href="#contact" class="w-full sm:w-auto px-8 py-4 bg-gray-800 text-white font-semibold rounded-xl hover:bg-gray-700 transition-colors glass-card">
+                        Get a Free Quote
+                    </a>
+                </div>
+                <div class="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto border-t border-b border-gray-800 py-6">
+                    <div class="text-center">
+                        <p class="text-4xl font-extrabold text-blue-400">3+</p>
+                        <p class="text-gray-400 text-sm mt-1">Years of Craft</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-4xl font-extrabold text-blue-400">800+</p>
+                        <p class="text-gray-400 text-sm mt-1">Short Form Edits</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-4xl font-extrabold text-blue-400">95%</p>
+                        <p class="text-gray-400 text-sm mt-1">Client Satisfaction</p>
+                    </div>
+                     <div class="text-center col-span-2 md:col-span-1">
+                        <p class="text-4xl font-extrabold text-blue-400">24H</p>
+                        <p class="text-gray-400 text-sm mt-1">First Draft Speed</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       <section id="portfolio" class="py-24 px-6 relative bg-black">
+        <div class="container mx-auto text-center max-w-6xl">
+            <h2 class="text-sm font-bold text-blue-500 uppercase tracking-widest mb-2">Our Best Work</h2>
+            <h3 class="text-4xl md:text-5xl font-extrabold text-white">
+                Showcasing Cinematic Excellence
+            </h3>
+            <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-lg">
+                Check out some of our latest projects in cinematic video editing and motion graphics.
+            </p>
+
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8">
+                
+                <div class="glass-card p-0 rounded-xl aspect-[9/16] overflow-hidden">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/uAnPhVK2thI?controls=1" title="YouTube Short 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                
+                <div class="glass-card p-0 rounded-xl aspect-[9/16] overflow-hidden">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/Ry8xaBRt1UY?controls=1" title="YouTube Short 2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+                
+                <div class="glass-card p-0 rounded-xl aspect-[9/16] overflow-hidden">
+                    <iframe class="w-full h-full" src="https://youtube.com/embed/r-7rNf3qcvU?si=RimowP_0C66T4a6x" title="YouTube Short 3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+
+                <div class="glass-card p-0 rounded-xl aspect-[9/16] overflow-hidden">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/7iDl1wTtv2o?controls=1" title="YouTube Short 4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <h4 class="text-3xl font-bold text-white mt-16 mb-6 border-b border-gray-800 pb-2 inline-block">Long Form Content</h4>
+
+            <div class="grid grid-cols-1 gap-8 max-w-4xl mx-auto">
+                <div class="glass-card p-0 rounded-xl aspect-video overflow-hidden">
+                    <iframe class="w-full h-full" src="https://www.youtube.com/embed/FBEMk-eQ2jA?si=dHQN--sI53cEN6xk" title="YouTube Long Form" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                </div>
+            </div>
+            
+            <a href="#contact" class="mt-12 inline-flex items-center text-blue-400 font-semibold hover:text-blue-300 transition-colors border border-blue-400 px-6 py-3 rounded-xl">
+                Ready to be featured in our portfolio? Get started <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+            </a>
+        </div>
+
+        <section id="thumbnails" class="py-24 px-6 relative bg-black">
+            <div class="container mx-auto text-center max-w-6xl">
+                <h2 class="text-sm font-bold text-blue-500 uppercase tracking-widest mb-2">Our Work</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-white">
+                    Crafted for Clicks &amp; Engagement
+                </h3>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-lg">
+                    We design compelling thumbnails and edit videos that don't just get seen—they get clicked.
+                </p>
+        
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Thumbnail 3 (Wide) -->
+                    <div class="glass-card p-0 rounded-xl aspect-video overflow-hidden md:col-span-2">
+                        <img src="https://i.ibb.co/7t4h366V/vibrane.jpg" alt="vibrane thumbnail" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Thumbnail 1 (Tall) -->
+                    <div class="glass-card p-0 rounded-xl aspect-[9/16] overflow-hidden">
+                        <img src="https://i.ibb.co/bR5cTTX2/Gemini-Generated-Image-sku3wisku3wisku3.png" alt="Sample Thumbnail 1 - AI Generated" class="w-full h-full object-cover">
+                    </div>
+                    
+                    <!-- Thumbnail 2 (Tall) -->
+                    <div class="glass-card p-0 rounded-xl aspect-[9/16] overflow-hidden">
+                        <img src="https://i.ibb.co/chKjf0HZ/FACELESS.jpg" alt="Sample Thumbnail 2 - Faceless Channel" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                
+                <a href="https://indicreed.my.canva.site/" target="_blank" class="mt-12 inline-flex items-center text-blue-400 font-semibold hover:text-blue-300 transition-colors border border-blue-400 px-6 py-3 rounded-xl">
+                    See the Full Portfolio <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- NEW BRANDS SECTION -->
+        <section id="brands" class="py-24 px-6 relative bg-gradient-to-b from-black to-[#0a0a0a] border-t border-gray-900">
+            <div class="container mx-auto text-center max-w-6xl">
+                <h2 class="text-sm font-bold text-blue-500 uppercase tracking-widest mb-2">Trusted Partners</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-white">
+                    Brands We Work With
+                </h3>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-lg">
+                    Collaborating with visionary creators and companies to tell their stories.
+                </p>
+                
+                <!-- Logos Grid -->
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 items-center justify-center">
+                    
+                    <!-- Brand 1 -->
+                    <a href="https://imgbb.com/" target="_blank" class="brand-item flex items-center justify-center h-40 w-full p-8 group">
+                        <img src="https://i.ibb.co/QFLz9BWS/logo.png" alt="Brand Logo 1" class="max-h-full max-w-full object-contain">
+                    </a>
+
+                    <!-- Brand 2 -->
+                    <a href="https://ibb.co/TxVcgcHL" target="_blank" class="brand-item flex items-center justify-center h-40 w-full p-8 group">
+                        <img src="https://i.ibb.co/pBt2L23y/Tern-logo-01.png" alt="Tern Brand Logo" class="max-h-full max-w-full object-contain">
+                    </a>
+
+                    <!-- Brand 3 -->
+                    <a href="https://imgbb.com/" target="_blank" class="brand-item flex items-center justify-center h-40 w-full p-8 group">
+                        <img src="https://i.ibb.co/RpYGDMRp/Logo-T-3.png" alt="Brand Logo 3" class="max-h-full max-w-full object-contain">
+                    </a>
+
+                    <!-- Brand 4 -->
+                    <a href="https://ibb.co/9m78kv0M" target="_blank" class="brand-item flex items-center justify-center h-40 w-full p-8 group">
+                        <img src="https://i.ibb.co/NgMVd3q4/ROTARYLOGOWITH-WHEEL.png" alt="Rotary Brand Logo" class="max-h-full max-w-full object-contain">
+                    </a>
+
+                </div>
+                
+                <div class="mt-16 inline-flex items-center space-x-3 p-1 pl-1 pr-4 bg-gray-900/50 rounded-full border border-gray-800 backdrop-blur-sm hover:border-blue-500/50 transition-colors">
+                    <div class="flex -space-x-2 overflow-hidden pl-2">
+                        <div class="w-8 h-8 rounded-full bg-gradient-to-r from-blue-500 to-blue-600 border-2 border-black"></div>
+                        <div class="w-8 h-8 rounded-full bg-gray-700 border-2 border-black"></div>
+                        <div class="w-8 h-8 rounded-full bg-gray-600 border-2 border-black"></div>
+                    </div>
+                    <p class="text-gray-400 text-sm font-medium">Join <span class="text-white">50+ creators</span> who trust Indicreed.</p>
+                </div>
+            </div>
+        </section>
+
+    </section>
+
+        <section id="about" class="py-24 px-6 relative section-glow">
+            <div class="container mx-auto grid md:grid-cols-2 gap-16 items-center max-w-6xl">
+                <div class="text-left">
+                    <h2 class="text-sm font-bold text-blue-500 uppercase tracking-widest mb-2">Our Foundation</h2>
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-white leading-snug">
+                        The Vision of Aryan Sharma
+                    </h3>
+                    <p class="text-gray-400 mt-6 text-lg leading-relaxed">
+                        At *Indicreed Studio*, we blend raw creativity with technical expertise to transform your vision into stunning visual content. We specialize in cinematic editing, storytelling, and high-quality motion design. We work closely with our clients—from content creators to businesses—to ensure every project reflects their unique style and exceeds expectations in a world flooded with generic edits.
+                    </p>
+                    <a href="#services" class="mt-8 inline-flex items-center text-blue-400 font-semibold hover:text-blue-300 transition-colors">
+                        View Editing Expertise <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                    </a>
+                </div>
+                <div class="flex justify-center">
+                    <div class="glass-card p-8 rounded-3xl max-w-sm w-full text-center">
+                        <img src="https://i.ibb.co/M58BKqPr/profile-pic-2.png" alt="Aryan Sharma" class="w-28 h-28 rounded-full mx-auto border-4 border-blue-600 object-cover shadow-lg">
+                        <h4 class="text-2xl font-bold text-white text-center mt-4">Aryan Sharma</h4>
+                        <p class="text-blue-400 text-center text-sm">Founder & Lead Editor</p>
+                        <p class="text-gray-400 text-center mt-4 text-sm italic">"We're not just cutting clips; we're crafting brand assets. Our mission is to make your content undeniable."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="services" class="py-24 px-6 bg-black">
+            <div class="container mx-auto text-center max-w-6xl">
+                <h2 class="text-sm font-bold text-blue-500 uppercase tracking-widest mb-2">Our Creative Arsenal</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-white">
+                    Customized Video Editing Packages
+                </h3>
+                
+                <div class="mt-16">
+                    <h4 class="text-3xl font-bold text-white mb-10 border-b border-gray-800 pb-4 inline-block">Short Form Editing (Reels, Shorts, TikTok)</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="glass-card p-8 rounded-3xl text-left flex flex-col">
+                            <h5 class="text-2xl font-bold text-white">BASIC CUT</h5>
+                            <p class="text-sm text-gray-500 mt-2 mb-6">Standard Turnaround: 4 Days</p>
+                            <ul class="text-gray-300 flex-grow list-style-check text-sm">
+                                <li>Basic Cuts & Trims, Silence Removal</li>
+                                <li>Simple Transitions & B-Roll integration</li>
+                                <li>Audio Cleanup & Music Overlay</li>
+                                <li>Basic Color Correction (LUTS)</li>
+                            </ul>
+                            <a href="#contact" class="mt-8 text-center w-full px-6 py-3 bg-gray-800 text-white font-semibold rounded-xl hover:bg-gray-700 transition-colors">Inquire Now</a>
+                        </div>
+                        
+                        <div class="glass-card p-8 rounded-3xl text-left ring-2 ring-blue-500 flex flex-col relative bg-blue-900/10">
+                            <span class="absolute top-0 right-8 -mt-4 px-4 py-1 bg-blue-600 text-white text-xs font-bold rounded-full shadow-lg transform rotate-2">MOST POPULAR</span>
+                            <h5 class="text-2xl font-bold text-white">INTERMEDIATE PRO</h5>
+                            <p class="text-sm text-gray-500 mt-2 mb-6">Standard Turnaround: 4 Days</p>
+                            <ul class="text-gray-300 flex-grow list-style-check text-sm">
+                                <li><strong class="text-blue-300">✓ All Basic Features</strong></li>
+                                <li>Dynamic Zoom & Advanced Transitions</li>
+                                <li>Professional <strong class="text-blue-300">Color Grading</strong></li>
+                                <li>Custom Animated Captions & Titles</li>
+                                <li>Basic Motion Graphics (lower thirds)</li>
+                            </ul>
+                            <a href="#contact" class="mt-8 text-center w-full px-6 py-3 bg-blue-600 text-white font-bold rounded-xl hover:bg-blue-500 transition-colors cta-button">Start This Package</a>
+                        </div>
+                        
+                        <div class="glass-card p-8 rounded-3xl text-left flex flex-col">
+                            <h5 class="text-2xl font-bold text-white">CINEMATIC MASTER</h5>
+                            <p class="text-sm text-gray-500 mt-2 mb-6">Standard Turnaround: 7 Days</p>
+                            <ul class="text-gray-300 flex-grow list-style-check text-sm">
+                                <li><strong class="text-blue-300">✓ All Intermediate Features</strong></li>
+                                <li>Complex VFX, Green Screen Keying</li>
+                                <li>Full Sound Design & Mixing</li>
+                                <li><strong class="text-blue-300">Script & Story Structure</strong> Enhancement</li>
+                                <li>Advanced Motion Tracking & Graphics</li>
+                            </ul>
+                            <a href="#contact" class="mt-8 text-center w-full px-6 py-3 bg-gray-800 text-white font-semibold rounded-xl hover:bg-gray-700 transition-colors">Inquire Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-20">
+                    <h4 class="text-3xl font-bold text-white mb-10 border-b border-gray-800 pb-4 inline-block">Long Form Editing (YouTube, Corporate, Vlogs)</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 opacity-80 pointer-events-none">
+                        <div class="glass-card p-8 rounded-3xl text-left flex flex-col border-dashed border-gray-700">
+                            <h5 class="text-2xl font-bold text-gray-600">Basic</h5>
+                            <p class="text-sm text-gray-700 mt-2 mb-6">4-Day Turnaround</p>
+                            <ul class="text-gray-700 flex-grow list-style-check text-sm">
+                                <li>Basic Cuts & Timelines</li>
+                                <li>Audio Sync & Noise Reduction</li>
+                                <li>Simple Intro/Outro</li>
+                                <li>Standard Export</li>
+                            </ul>
+                            <div class="mt-8 text-center w-full px-6 py-3 bg-gray-900 text-gray-700 font-semibold rounded-xl">Custom Quote</div>
+                        </div>
+                        <div class="glass-card p-8 rounded-3xl text-left flex flex-col border-dashed border-gray-700">
+                            <h5 class="text-2xl font-bold text-gray-600">Intermediate</h5>
+                            <p class="text-sm text-gray-700 mt-2 mb-6">4-Day Turnaround</p>
+                            <ul class="text-gray-700 flex-grow list-style-check text-sm">
+                                <li>Advanced Cuts & Pacing</li>
+                                <li>Color Grading</li>
+                                <li>Text/Subtitle Overlays</li>
+                                <li>Basic B-Roll Integration</li>
+                            </ul>
+                            <div class="mt-8 text-center w-full px-6 py-3 bg-gray-900 text-gray-700 font-semibold rounded-xl">Custom Quote</div>
+                        </div>
+                        <div class="glass-card p-8 rounded-3xl text-left flex flex-col">
+                            <h5 class="text-2xl font-bold text-gray-600">Advanced</h5>
+                            <p class="text-sm text-gray-700 mt-2 mb-6">7-Day Turnaround</p>
+                            <ul class="text-gray-700 flex-grow list-style-check text-sm">
+                                <li>Cinematic Grading & VFX</li>
+                                <li>Full Storytelling Structure</li>
+                                <li>Custom Motion Graphics</li>
+                                <li>Advanced Sound Mixing</li>
+                            </ul>
+                            <div class="mt-8 text-center w-full px-6 py-3 bg-gray-900 text-gray-700 font-semibold rounded-xl">Custom Quote</div>
+                        </div>
+                    </div>
+                      <p class="text-xl font-semibold text-blue-400 mt-10">
+                          Long Form Editing is currently <span class="underline">Quote-Based Only</span>. Please contact us directly for an accurate estimate.
+                      </p>
+                </div>
+            </div>
+        </section>
+
+ 
+
+        <section id="why-us" class="py-24 px-6 relative section-glow">
+            <div class="container mx-auto text-center max-w-6xl">
+                <h2 class="text-sm font-bold text-blue-500 uppercase tracking-widest mb-2">Our Competitive Edge</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-white">
+                    The Indicreed Difference
+                </h3>
+                <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="glass-card p-8 rounded-3xl text-center">
+                        <div class="mx-auto bg-blue-900/30 h-16 w-16 rounded-full flex items-center justify-center border border-blue-700/50">
+                            <i data-lucide="camera" class="w-8 h-8 text-blue-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mt-6">Cinematic Storytelling</h4>
+                        <p class="text-gray-400 mt-2 text-sm">We don't just edit clips; we structure narratives that grab attention and hold viewers until the very end.</p>
+                    </div>
+                    <div class="glass-card p-8 rounded-3xl text-center">
+                        <div class="mx-auto bg-blue-900/30 h-16 w-16 rounded-full flex items-center justify-center border border-blue-700/50">
+                            <i data-lucide="layers" class="w-8 h-8 text-blue-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mt-6">Technical Mastery</h4>
+                        <p class="text-gray-400 mt-2 text-sm">From seamless VFX integration to frame-accurate motion graphics, our technical execution is flawless.</p>
+                    </div>
+                    <div class="glass-card p-8 rounded-3xl text-center">
+                        <div class="mx-auto bg-blue-900/30 h-16 w-16 rounded-full flex items-center justify-center border border-blue-700/50">
+                            <i data-lucide="users" class="w-8 h-8 text-blue-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mt-6">Client Collaboration</h4>
+                        <p class="text-gray-400 mt-2 text-sm">Your vision guides our blueprint. We maintain transparent and constant communication throughout the process.</p>
+                    </div>
+                    <div class="glass-card p-8 rounded-3xl text-center">
+                        <div class="mx-auto bg-blue-900/30 h-16 w-16 rounded-full flex items-center justify-center border border-blue-700/50">
+                            <i data-lucide="zap" class="w-8 h-8 text-blue-400"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white mt-6">Speed & Reliability</h4>
+                        <p class="text-gray-400 mt-2 text-sm">We guarantee on-time delivery without compromising the cinematic quality your content deserves.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact" class="py-24 px-6 relative">
+            <div class="container mx-auto max-w-4xl text-center">
+                <div class="glass-card p-10 md:p-16 rounded-3xl">
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-white leading-tight">
+                        Ready to Elevate Your Visuals?
+                    </h3>
+                    <p class="text-gray-400 mt-6 max-w-xl mx-auto text-lg">
+                        We're open to long-term collaborations and new, high-impact projects. Reach out today and let's craft something truly *extraordinary*.
+                    </p>
+                    <div class="mt-10">
+                        <a href="tel:+917037311229" class="inline-block bg-blue-600 text-white font-bold text-xl px-12 py-5 rounded-xl cta-button">
+                            Call or WhatsApp Now 📞
+                        </a>
+                    </div>
+                    <p class="mt-6 text-sm text-gray-500">
+                        Or contact us directly via WhatsApp/Phone: <a href="https://wa.me/917037311229" target="_blank" class="text-blue-400 hover:underline">+91 7037311229</a> 
+                        <span class="mx-2 text-gray-700">|</span> 
+                        Email: <a href="mailto:workindicreed@gmail.com" class="text-blue-400 hover:underline">workindicreed@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="border-t border-gray-800 py-8 px-6 bg-[#0a0a0a]">
+        <div class="container mx-auto text-center text-gray-600">
+            
+            <div class="flex justify-center items-center space-x-6 mb-4">
+                
+        
+                <a href="https://www.instagram.com/aryan_indicreed/" target="_blank" class="text-gray-400 hover:text-pink-500 transition-colors hover:scale-110 transform duration-200"><i data-lucide="instagram" class="w-6 h-6"></i></a>
+                <a href="https://www.linkedin.com/company/indicreed-studios" target="_blank" class="text-gray-400 hover:text-blue-600 transition-colors hover:scale-110 transform duration-200"><i data-lucide="linkedin" class="w-6 h-6"></i></a>
+                <a href="https://www.youtube.com/@Indicreed" target="_blank" class="text-gray-400 hover:text-red-600 transition-colors hover:scale-110 transform duration-200"><i data-lucide="youtube" class="w-6 h-6"></i></a>
+                <a href="https://indicreed.my.canva.site/" target="_blank" class="text-gray-400 hover:text-blue-500 transition-colors ml-4 p-2 border border-gray-700 rounded-full w-8 h-8 flex items-center justify-center hover:border-blue-500">
+                    <span class="text-blue-500 text-base font-extrabold leading-none cinzel-font">A</span>
+                </a>
+           
+            </div>
+            
+            <p>&copy; 2025 INDICREED STUDIOS. All Rights Reserved. Crafted by Aryan Sharma.</p>
+            <p class="text-xs mt-2">Based in MEERUT, Uttar Pradesh, INDIA</p>
+        </div>
+    </footer>
+
+
+    <script>
+        // --- Mobile Menu ---
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
